@@ -1,0 +1,77 @@
+export const SITE = {
+  name: "Ayat Online Quran Academy",
+  shortName: "Ayat Academy",
+  url: "https://ayatonlinequranacademy.com",
+  description:
+    "Live 1-on-1 online Quran classes with qualified male and female tutors. Learn Noorani Qaida, Tajweed, Hifz, Tafseer, Islamic Studies, Arabic, Urdu, and School Tutoring from home.",
+  whatsappNumber: "923009109924",
+  whatsappDisplay: "+92 300 9109924",
+  whatsappUrl:
+    "https://wa.me/923009109924?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20a%20free%20trial%20class%20at%20Ayat%20Online%20Quran%20Academy.",
+  email: "info@ayatonlinequranacademy.com",
+  location: "Bahawalpur, Pakistan",
+  availability: "24/7 Worldwide Online Classes",
+  logo: "/images/logo.webp",
+  social: {
+    facebook: "https://www.facebook.com/ayatonlinequranacademy1",
+    instagram: "https://www.instagram.com/ayatonlinequranacademy",
+    linkedin: "https://www.linkedin.com/in/ayat-online-quran-academy-88598a342/",
+    x: "https://x.com/TaqiUsmani143",
+  },
+  bankDetails: {
+    accountTitle: "MUHAMMAD TAQI",
+    bankName: "Bank Of Punjab",
+    accountNumber: "6020443318400018",
+    iban: "PK25BPUN6020443318400018",
+    branchCode: "161",
+  },
+  serviceLinks: [
+    {
+      label: "Quran Courses",
+      href: "/quran-courses",
+      description: "Noorani Qaida, Tajweed, Hifz & Tafseer",
+    },
+    {
+      label: "Islamic Studies",
+      href: "/islamic-studies",
+      description: "Namaz, Duas, 40 Ahadith, Seerah & Adab",
+    },
+    {
+      label: "Language Courses",
+      href: "/language-courses",
+      description: "Quranic Arabic & Urdu Speaking/Writing",
+    },
+    {
+      label: "School Tutoring",
+      href: "/school-tutoring",
+      description: "Math, Science & Homework (Nursery–Grade 8)",
+    },
+  ],
+  navLinks: [
+    { label: "Home", href: "/" },
+    { label: "Packages", href: "/packages" },
+    { label: "About Us", href: "/about-us" },
+    { label: "Blogs", href: "/blogs" },
+    { label: "Contact", href: "/contact-us" },
+  ],
+  quickLinks: [
+    { label: "Home", href: "/" },
+    { label: "About Us", href: "/about-us" },
+    { label: "Packages & Fees", href: "/packages" },
+    { label: "Free Trial", href: "/free-trial" },
+    { label: "FAQs", href: "/faqs" },
+    { label: "Terms & Policies", href: "/terms-policies" },
+    { label: "Blogs", href: "/blogs" },
+    { label: "Contact Us", href: "/contact-us" },
+  ],
+  importantCourses: [
+    { label: "Basic Noorani Qaida", href: "/quran-courses#noorani-qaida" },
+    { label: "Quran Reading with Tajweed", href: "/quran-courses#tajweed" },
+    { label: "Quran Memorization (Hifz)", href: "/quran-courses#hifz" },
+    { label: "Quran Translation & Tafseer", href: "/quran-courses#tafseer" },
+    { label: "Basic Islamic Education", href: "/islamic-studies#basic-islamic-education" },
+    { label: "Masnoon Duas & Daily Adhkar", href: "/islamic-studies#masnoon-duas" },
+    { label: "40 Ahadith for Kids", href: "/islamic-studies#40-ahadith" },
+    { label: "Seerat-un-Nabi Course", href: "/islamic-studies#seerat-un-nabi" },
+  ],
+} as const;

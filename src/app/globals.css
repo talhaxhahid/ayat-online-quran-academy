@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+:root {
+  --bg-limestone: #f6f2ea;
+  --bg-alabaster: #fbf9f4;
+  --bg-lapis: #0f1d2b;
+  --bg-lapis-deep: #09131d;
+  --bg-emerald: #124e3f;
+  --accent-brass: #b8860b;
+  --accent-brass-light: #d4a63a;
+  --ink-primary: #141d26;
+  --ink-secondary: #3f4e5e;
+  --ink-on-dark: #f4efe4;
+  --ink-muted-dark: #b8c4d0;
+  --border-hairline: rgba(20, 29, 38, 0.12);
+  --border-hairline-dark: rgba(244, 239, 228, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-limestone);
+    color: var(--ink-primary);
+  }
+
+  body {
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-limestone);
+    color: var(--ink-primary);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-bricolage), system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .font-arabic {
+    font-family: var(--font-amiri), serif;
+  }
+
+  ::selection {
+    background-color: var(--bg-emerald);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-brass);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom scrollbar themed to palette */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-limestone);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 29, 43, 0.25);
+  border-radius: 9999px;
+  border: 2px solid var(--bg-limestone);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bg-emerald);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural Mashrabiya lattice motif */
+.bg-mashrabiya {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23b8860b' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M32 0L40 24L64 32L40 40L32 64L24 40L0 32L24 24Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-mashrabiya-light {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23124e3f' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M32 0L40 24L64 32L40 40L32 64L24 40L0 32L24 24Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Marquee keyframes */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll-reverse 38s linear infinite;
+}
+
+.marquee-wrap:hover .animate-marquee,
+.marquee-wrap:hover .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+/* Hide horizontal scrollbar on carousel tracks */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none;
+  }
+}
