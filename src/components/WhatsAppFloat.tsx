@@ -9,18 +9,18 @@ export function WhatsAppFloat() {
         href={SITE.whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Muhammad Taqi on WhatsApp"
+        aria-label="Chat with Ayat Quran Academy on WhatsApp"
         className="group flex items-center gap-3 pl-2 pr-3.5 py-1.5 rounded-full bg-[var(--bg-lapis)]/95 backdrop-blur-md text-white border border-[var(--accent-brass-light)]/40 shadow-2xl hover:border-[var(--accent-brass-light)] transition-all hover:-translate-y-0.5"
       >
-        {/* Circular Avatar with unclipped active indicator */}
+        {/* Circular Logo Avatar with active indicator */}
         <div className="relative shrink-0">
-          <div className="relative w-10 h-10 rounded-full overflow-hidden border-2 border-[var(--accent-brass-light)]">
+          <div className="relative w-10 h-10 rounded-full overflow-hidden border-2 border-[var(--accent-brass-light)] bg-white p-0.5">
             <Image
-              src="/images/muhammad-taqi.webp"
-              alt="Muhammad Taqi — Ayat Online Quran Academy"
+              src={SITE.logo}
+              alt="Ayat Quran Academy Logo"
               fill
               sizes="40px"
-              className="object-cover"
+              className="object-contain"
             />
           </div>
           <span
@@ -32,7 +32,7 @@ export function WhatsAppFloat() {
         {/* Name */}
         <div className="flex flex-col leading-tight pr-1 whitespace-nowrap">
           <span className="font-display font-bold text-sm text-white">
-            Muhammad Taqi
+            Ayat Quran Academy
           </span>
           <span className="text-[11px] text-[var(--ink-muted-dark)]">
             Online 24/7
